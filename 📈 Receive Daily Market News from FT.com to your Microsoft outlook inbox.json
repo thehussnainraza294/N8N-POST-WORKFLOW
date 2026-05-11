@@ -127,7 +127,7 @@
 "id": "5412a5ee-dbbe-4fcc-98a5-6fafc37b94d1",
 "name": "News together",
 "type": "string",
-"value": "=Yahoo news :\n\n{{ $json['Headline '] }};\n\n{{ $('HTML').item.json['News #1'] }};\n\n{{ $('HTML').item.json['News #2'] }};\n\nFinancial times news :\n\n{{ $('Extract specific content').item.json['Headline #1'] }};\n\n{{ $('Extract specific content').item.json['Headline #2'] }};\n\n{{ $('Extract specific content').item.json['Editor\\'s Picks'] }};\n\n{{ $('Extract specific content').item.json['Top Stories'] }};\n\n{{ $('Extract specific content').item.json.Spotlight }};\n\n{{ $('Extract specific content').item.json['Various News'] }};\n\n{{ $('Extract specific content').item.json['Europe News'] }};\n\n"
+"value": "=Financial times news :\n\n{{ $('Extract specific content').item.json['Headline #1'] }};\n\n{{ $('Extract specific content').item.json['Headline #2'] }};\n\n{{ $('Extract specific content').item.json['Editor\\'s Picks'] }};\n\n{{ $('Extract specific content').item.json['Top Stories'] }};\n\n{{ $('Extract specific content').item.json.Spotlight }};\n\n{{ $('Extract specific content').item.json['Various News'] }};\n\n{{ $('Extract specific content').item.json['Europe News'] }};\n"
 }
 ]
 }
@@ -177,7 +177,7 @@
 "parameters": {
 "subject": "Financial news from today",
 "bodyContent": "=News of the day : \n\n{{ $json.output }}",
-"toRecipients": "",
+"toRecipients": "thehussnainraza294@gmail.com",
 "additionalFields": {
 "bodyContentType": "html"
 }
